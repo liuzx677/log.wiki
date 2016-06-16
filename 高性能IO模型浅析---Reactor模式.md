@@ -16,3 +16,23 @@ Reactor设计模式
 线程模型
 ![](http://note.youdao.com/yws/public/resource/24a8bb9631d607c958ab0367b1250f42/BCB275CFC0DD4EA5AB7FDD965434A28F)
 
+实践：
+基于NIO编写网络echo程序，这里用到Reactor模型：
+类图：
+![](http://note.youdao.com/yws/public/resource/24a8bb9631d607c958ab0367b1250f42/F417D9739B8A49AFBC6DB360A02E73A1)
+职责说明：
+Reactor:响应读写事件，readWorker监听Selector
+Handle:处理内容，解析协议，进行逻辑处理
+Acceptor:监听绑定端口，注册accept事件到selector,建立连接
+Connnection:读取socket内容，注册read、write事件到selector
+
+流程：
+建连
+![](http://note.youdao.com/yws/public/resource/24a8bb9631d607c958ab0367b1250f42/D1A8849D6E6D4273A26A13223997BB2D)
+响应读
+![](http://note.youdao.com/yws/public/resource/24a8bb9631d607c958ab0367b1250f42/1C0C247718C54E5BA7BDC6669D224DB7)
+处理写
+![](http://note.youdao.com/yws/public/resource/24a8bb9631d607c958ab0367b1250f42/C85488AAEEEB4E1D89BB04234A83F50A)
+
+==【完】==
+若有收获，感谢+star
