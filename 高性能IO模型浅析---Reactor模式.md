@@ -14,3 +14,5 @@ Reactor设计模式
 火车做法：火车卧铺车厢是乘客访问的主体（Reactor），乘客上车后，到售票员（acceptor）处登记，之后乘客便可以休息睡觉去了，当到达乘客所要到达的目的地后，售票员将其唤醒即可。
 
 线程模型
+![](http://note.youdao.com/yws/public/resource/24a8bb9631d607c958ab0367b1250f42/BCB275CFC0DD4EA5AB7FDD965434A28F)
+
