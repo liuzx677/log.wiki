@@ -50,6 +50,3 @@ Connnection:读取socket内容，注册read、write事件到selector
 
 ![](http://note.youdao.com/yws/public/resource/24a8bb9631d607c958ab0367b1250f42/C85488AAEEEB4E1D89BB04234A83F50A)
 
-==【完】==
-
-若有收获，感谢+star
